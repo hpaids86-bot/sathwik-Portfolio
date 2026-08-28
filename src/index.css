@@ -1,0 +1,123 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --bg-primary: #F4F1EA;
+    --primary-dark: #10251D;
+    --accent-copper: #C46A3A;
+    --secondary-champagne: #D9C7A5;
+    --text-main: #18201C;
+    --text-muted: #68736D;
+    --white: #FFFFFF;
+    
+    --font-serif: 'Cormorant Garamond', 'Playfair Display', Georgia, serif;
+    --font-heading: 'Playfair Display', Georgia, serif;
+    --font-sans: 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    --font-mono: 'JetBrains Mono', monospace;
+  }
+
+  html {
+    background-color: #F4F1EA;
+    color: #18201C;
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+  }
+
+  /* Custom subtle scrollbar */
+  ::-webkit-scrollbar {
+    width: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #F4F1EA;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #D9C7A5;
+    border-radius: 3px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #C46A3A;
+  }
+}
+
+/* Custom Typography & Editorial Utility Classes */
+.font-serif-title {
+  font-family: 'Playfair Display', 'Cormorant Garamond', Georgia, serif;
+}
+
+.font-editorial-quote {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+}
+
+.font-mono-code {
+  font-family: 'JetBrains Mono', monospace;
+}
+
+/* Editorial line decorations */
+.editorial-border {
+  border-color: rgba(217, 199, 165, 0.45);
+}
+
+.editorial-border-dark {
+  border-color: rgba(16, 37, 29, 0.12);
+}
+
+.editorial-border-copper {
+  border-color: rgba(196, 106, 58, 0.35);
+}
+
+/* Subtle glassmorphism */
+.glass-panel {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(217, 199, 165, 0.5);
+}
+
+.glass-panel-dark {
+  background: rgba(16, 37, 29, 0.85);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(217, 199, 165, 0.2);
+}
+
+/* Geometric Blueprint Grid Pattern */
+.bg-blueprint-grid {
+  background-size: 40px 40px;
+  background-image: 
+    linear-gradient(to right, rgba(217, 199, 165, 0.18) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(217, 199, 165, 0.18) 1px, transparent 1px);
+}
+
+.bg-blueprint-grid-dark {
+  background-size: 48px 48px;
+  background-image: 
+    linear-gradient(to right, rgba(217, 199, 165, 0.08) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(217, 199, 165, 0.08) 1px, transparent 1px);
+}
+
+/* Dot grid for environmental & data telemetry visuals */
+.bg-dot-pattern {
+  background-image: radial-gradient(rgba(196, 106, 58, 0.25) 1px, transparent 1px);
+  background-size: 20px 20px;
+}
+
+/* Pulse animation for system nodes */
+@keyframes pulse-subtle {
+  0%, 100% { opacity: 0.4; transform: scale(1); }
+  50% { opacity: 0.9; transform: scale(1.08); }
+}
+
+.animate-pulse-subtle {
+  animation: pulse-subtle 4s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+@keyframes signal-flow {
+  0% { transform: translateY(0%); opacity: 0; }
+  30% { opacity: 1; }
+  80% { opacity: 0.8; }
+  100% { transform: translateY(100%); opacity: 0; }
+}
+
+.animate-signal-flow {
+  animation: signal-flow 3s linear infinite;
+}
