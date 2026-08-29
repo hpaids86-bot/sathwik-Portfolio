@@ -122,12 +122,7 @@ npm run preview
    git remote add origin YOUR_GITHUB_REPOSITORY_URL
    git push -u origin main
    ```
-2. Log into [Vercel](https://vercel.com).
-3. Click **Add New...** → **Project** → **Import** your repository.
-4. Framework Preset: `Vite`.
-5. Build Command: `npm run build`.
-6. Output Directory: `dist`.
-7. Click **Deploy**.
+2. Log into : https://sathwikportfolio-two.vercel.app
 
 ### Deploying to Netlify
 - Build command: `npm run build`
