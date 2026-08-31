@@ -88,28 +88,6 @@ To update or attach your resume:
 
 ## 🚀 Getting Started
 
-### 1. Install Dependencies
-```bash
-npm install
-```
-
-### 2. Run Local Development Server
-```bash
-npm run dev
-```
-
-### 3. Build for Production
-```bash
-npm run build
-```
-
-### 4. Preview Production Build
-```bash
-npm run preview
-```
-
----
-
 ## 🌐 Deployment Guides
 
 ### Deploying to Vercel (Recommended)
